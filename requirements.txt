@@ -5,3 +5,4 @@ pyjwt
 argon2-cffi
 python-multipart
 pillow
+boto3
