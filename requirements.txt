@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+psycopg[binary]
+pyjwt
+argon2-cffi
+python-multipart
+pillow
